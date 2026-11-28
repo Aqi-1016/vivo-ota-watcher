@@ -4,43 +4,40 @@
     "device_type": "phone",
     "model_sw_ver": "PD2338",
     "device_model": "V2338A",
-    "sw_version": "16.2.13.2.W10",
+    "sw_version": "16.2.14.2.W10",
     "android_ver": 16,
     "snp": "A0000000000000A",
     "is_full": "true"
   },
-  "checked_at": "2026-11-18T20:48:27+00:00",
+  "checked_at": "2026-11-28T08:39:52+00:00",
   "result": {
     "status": "success",
     "data": {
       "retcode": 0,
       "patch": {
-        "version": "16.2.14.1.W10.V000L1",
-        "pk": "https://sysupgrade.vivo.com.cn/pk/redir.do?name=%40a199399%3D%3D13oomKkCXYlUXYP3XZd6nMB3QMkMH09gXYkESNlCiY5JdMdZQMwZyN5FS0w1SNdJQNzjz3kwibnxTakxdK41&fileType=relative&fileLength=8614808045&packageType=patch",
-        "pkName": "20261019183614667b8edd11ef8b8ce4756e6b74f5df4e.zip",
-        "pkSha256": "5504609e7434cd2d4807eac60d9b7bb26f529799a82ce11960159152bffde803",
-        "pkLen": "8614808045",
-        "h5Zip": "https://sysdesc.vivo.com.cn/upgrade/h5/2026/10/2026102720004490062277-2.zip",
-        "h5ZipSha256": "28e8132780705c13f71e2c9a28aec55e8b8ae07cd3825d70c296bdaa5eaa2b2d",
-        "h5Url": "https://sysdesc.vivo.com.cn/upgrade/h5/2026/10/2026102720004490062277-2/index.html",
+        "version": "16.2.14.2.W10.V000L1",
+        "pk": "https://sysupgrade.vivo.com.cn/pk/redir.do?name=%40a120290%3D%3D13oomKyNSNXOQMXUHYrFSMXUdMkcS0zJyZdhQMz3SZXYS0B3QMwFQM41Q0wFSNdJQNzjz3kwibnxTakxdK70&fileType=relative&fileLength=8614611435&packageType=patch",
+        "pkName": "202611180941147596ca72486c2297e7ec517dec40c133.zip",
+        "pkSha256": "9a99422c727f009e68844d2e2f12fa182c6c4f43dcdc263322f0d6ab10f8ec1b",
+        "pkLen": "8614611435",
+        "h5Zip": "https://sysdesc.vivo.com.cn/upgrade/h5/2025/11/2025112609441398078722-2.zip",
+        "h5ZipSha256": "a98aaeb3dd2c9e70d3d9e72fb56dabc0690d783978fa5181165da2e37abda4a7",
+        "h5Url": "https://sysdesc.vivo.com.cn/upgrade/h5/2025/11/2025112609441398078722-2/index.html",
         "logVer": 2,
         "highLightFlag": 0,
-        "way": 0,
-        "waySetting": "{}",
+        "way": 1,
         "crossVersion": "",
         "osArdCross": "",
         "otaType": "AB",
         "osShowVer": "",
         "osVer": "Funtouch 16.0",
         "ardVer": "16",
-        "ggBug": 1,
+        "ggBug": 0,
         "space": 0,
         "checkString": ""
       },
       "ext": {
         "isFull": 1,
-        "bannerPic": "https://sysdesc.vivo.com.cn/upgrade/other/files/logo-OS6.svg",
-        "textColor": "255,255,86,102",
         "storage": 600,
         "t1": 38,
         "t2": 50,
@@ -53,20 +50,13 @@
         "nightUpgrade": 0,
         "bindChargeDay": 0,
         "space": 100,
-        "timeStamp": 1793816815026,
-        "logoConfig": "{   \"line1\": [     {       \"text\": \"Origin\",       \"font_weight\": \"90\"     },     {       \"text\": \"OS \",       \"font_weight\": \"40\"     },     {       \"text\": \"6\",       \"font_weight\": \"90\"     }   ] }",
-        "normalLogo": "",
-        "darkLogo": "",
-        "noticeLogo": "",
-        "winLogo": "",
-        "winDarkLogo": "",
-        "logoContent": "",
+        "timeStamp": 1795855193745,
         "osVer": "",
         "apiLevel": "",
         "ggBugDate": "2026-10-01",
         "ggInviteSwitch": 3
       },
-      "download_url": "https://sysupdxdl.vivo.com.cn/upgrade/oem/files/20261019183614667b8edd11ef8b8ce4756e6b74f5df4e.zip"
+      "download_url": "https://sysupdxdl.vivo.com.cn/upgrade/oem/files/202611180941147596ca72486c2297e7ec517dec40c133.zip"
     }
   },
   "history": [
@@ -93,6 +83,18 @@
       "ggBugDate": "2026-10-01",
       "first_seen": "2026-11-04T18:26:53+00:00",
       "last_seen": "2026-11-18T20:48:27+00:00"
+    },
+    {
+      "version": "16.2.14.2.W10.V000L1",
+      "pkName": "202611180941147596ca72486c2297e7ec517dec40c133.zip",
+      "pkSha256": "9a99422c727f009e68844d2e2f12fa182c6c4f43dcdc263322f0d6ab10f8ec1b",
+      "pkLen": "8614611435",
+      "download_url": "https://sysupdxdl.vivo.com.cn/upgrade/oem/files/202611180941147596ca72486c2297e7ec517dec40c133.zip",
+      "h5Url": "https://sysdesc.vivo.com.cn/upgrade/h5/2025/11/2025112609441398078722-2/index.html",
+      "isFull": 1,
+      "ggBugDate": "2026-10-01",
+      "first_seen": "2026-11-28T08:39:52+00:00",
+      "last_seen": "2026-11-28T08:39:52+00:00"
     }
   ]
 }
